@@ -27,6 +27,7 @@
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Google Play’s Zero-Tap Sign-In Requirement: A Guide for Flutter, Firebase and Supabase Developers](https://dev.to/sabeelmuttil/google-plays-zero-tap-sign-in-requirement-a-guide-for-flutter-firebase-and-supabase-developers-3h77)
 - [hi](https://dev.to/sabeelmuttil/hi-4ek6)
 <!-- BLOG-POST-LIST:END -->
 
